@@ -22,3 +22,5 @@ BuildInfo.yaml
 build
 CLAUDE.md
 *.next
+config.bat
+node_modules
