@@ -4,8 +4,8 @@
   "description": "Basic TypeScript client for DEX example",
   "type": "module",
   "scripts": {
-    "start": "tsx src/index.ts",
-    "build": "tsc"
+    "start": "node init && tsx src/index.ts",
+    "build": "node init && tsc"
   },
   "dependencies": {
     "@cedra-labs/ts-sdk": "^2.2.4"
