@@ -5,9 +5,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "tsx src/index.ts",
-    "build": "tsc",
-    "dev": "tsx --watch src/index.ts"
+    "start": "node init && tsx src/index.ts",
+    "build": "node init && tsc",
+    "dev": "node init && tsx --watch src/index.ts"
   },
   "dependencies": {
     "@cedra-labs/ts-sdk": "^2.2.1"
@@ -19,4 +19,4 @@
     "tsx": "^4.19.4",
     "typescript": "^5.8.3"
   }
-} 
+}
